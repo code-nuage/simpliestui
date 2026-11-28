@@ -1,204 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>simpliestui</title>
-    <link rel="stylesheet" href="simpliestui.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>simpliestui</title>
+  <link rel="stylesheet" href="simpliestui.css">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <main id="home">
+  <main id="home">
     <div class="container gap-big">
-        <section id="hero" class="gap-regular">
-            <h1 class="ts-huge tw-black">simpliestui</h1>
-            <h2 class="ts-hero tw-bold">A <span class="ts-hero tw-bold tc-primary">classic</span>, <span class="ts-hero tw-bold tc-warning">simple</span> design system with classes</h2>
-            <a href="https://www.github.com/code-nuage/simpliestui" class="grid-col-6 btn">Project page</a>
-        </section>
-        <hr class="separator">
-        <section id="containers" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Containers</h2>
-            <p><code>container</code> is the main class of simpliestui. Insert it in a div to get an adaptative centered surface.</p>
-            <pre><code>&lt;div class="container"&gt;
-    &lt;!-- content --&gt;
-&lt;div&gt;</code></pre>
-        </section>
-        <hr class="separator">
-        <section id="text" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Text</h2>
-            <div class="grid-row gap-regular">
-                <div class="grid-col-6">
-                    <h3 class="ts-display tw-bold"><code>text-font-* tf-*</code></h3>
-                    <p class="tf-title">Some text <code class="tw-regular">tf-title</code></p>
-                    <p class="tf-body">Some text <code class="tw-regular">tf-body</code></p>
-                    <p class="tf-mono">Some text <code class="tw-regular">tf-mono</code></p>
-                </div>
-                <div class="grid-col-6">
-                    <h3 class="ts-display tw-bold"><code>text-decoration-* td-*</code></h3>
-                    <p class="td-none">Some text <code class="td-none">td-none</code></p>
-                    <p class="td-under">Some text <code class="td-none">td-under</code></p>
-                    <p class="td-dash">Some text <code class="td-none">td-dash</code></p>
-                    <p class="td-wavy">Some text <code class="td-none">td-wavy</code></p>
-                    <p class="td-dot">Some text <code class="td-none">td-dot</code></p>
-                    <p class="td-over">Some text <code class="td-none">td-over</code></p>
-                    <p class="td-double">Some text <code class="td-none">td-double</code></p>
-                </div>
-                <div class="grid-col-6">
-                    <h3 class="ts-display tw-bold"><code>text-weight-* tw-*</code></h3>
-                    <p class="tw-thin">Some text <code class="tw-regular">tw-thin</code></p>
-                    <p class="tw-light">Some text <code class="tw-regular">tw-light</code></p>
-                    <p class="tw-regular">Some text <code class="tw-regular">tw-regular</code></p>
-                    <p class="tw-bold">Some text <code class="tw-regular">tw-bold</code></p>
-                    <p class="tw-black">Some text <code class="tw-regular">tw-black</code></p>
-                </div>
-                <div class="grid-col-6">
-                    <h3 class="ts-display tw-bold"><code>text-size-* ts-*</code></h3>
-                    <p class="ts-caption">Some text <code class="ts-body">ts-caption</code></p>
-                    <p class="ts-body">Some text <code class="ts-body">ts-body</code></p>
-                    <p class="ts-medium">Some text <code class="ts-body">ts-medium</code></p>
-                    <p class="ts-display">Some text <code class="ts-body">ts-display</code></p>
-                    <p class="ts-hero">Some text <code class="ts-body">ts-hero</code></p>
-                    <p class="ts-huge">Some text <code class="ts-body">ts-huge</code></p>
-                </div>
-                <div class="grid-col-6">
-                    <h3 class="ts-display tw-bold"><code>text-color-* tc-*</code></h3>
-                    <p class="tc-default">Some text <code class="tc-default">tc-default</code></p>
-                    <p class="tc-dark">Some text <code class="tc-default">tc-dark</code></p>
-                    <p class="tc-light">Some text <code class="tc-default">tc-light</code></p>
-                    <p class="tc-primary">Some text <code class="tc-default">tc-primary</code></p>
-                    <p class="tc-secondary">Some text <code class="tc-default">tc-secondary</code></p>
-                    <p class="tc-tertiary">Some text <code class="tc-default">tc-tertiary</code></p>
-                    <p class="tc-positive">Some text <code class="tc-default">tc-positive</code></p>
-                    <p class="tc-warning">Some text <code class="tc-default">tc-warning</code></p>
-                    <p class="tc-negative">Some text <code class="tc-default">tc-negative</code></p>
-                </div>
-            </div>
-        </section>
-        <hr class="separator">
-        <section id="buttons" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Buttons</h2>
-            <div>
-                <a class="btn">Link</a>
-                <a class="btn secondary">Cancel</a>
-                <a class="btn tertiary">Disabled</a>
-                <a class="btn positive">Create</a>
-                <a class="btn warning">Update</a>
-                <a class="btn negative">Delete</a>
-                <hr>
-                <a class="btn secondary left">Left</a><a class="btn center">Center</a><a class="btn negative right">Right</a>
-            </div>
-        </section>
-        <hr class="separator">
-        <section id="forms" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Forms</h2>
-            <form class="grid-row gap-regular">
-                <input class="grid-col-6" type="text" name="firstName" placeholder="Firstname">
-                <input class="grid-col-6" type="text" name="lastName" placeholder="Lastname">
-                <input class="grid-col-12" type="email" name="email" placeholder="Email">
-                <input class="grid-col-12" type="text" name="pseudo" placeholder="Pseudonym">
-                <input class="grid-col-12" type="password" name="password" placeholder="Password">
-                <input class="grid-col-12" type="password" name="repeatPassword" placeholder="Repeat password">
-                <label class="check-form grid-col-6" for="check-cgu">
-                    <input id="check-cgu" type="checkbox" name="gcu">
-                    <span>Accept GCU*</span>
-                </label>
-                <label class="check-form grid-col-6" for="check-emails">
-                    <input id="check-emails" type="checkbox" name="check-email">
-                    <span>I accept to receive mails about our product</span>
-                </label>
-                <input type="button" value="Register" class="btn grid-col-12">
-            </form>
-        </section><hr class="separator">
-        <section id="forms" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Tables</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Table header</th>
-                        <th>Cell header 1</th>
-                        <th>Cell header 2</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Cell 1</td>
-                        <td>Cell 2</td>
-                        <td>Cell 3</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th>Table footer</td>
-                        <td>Cell header 1</td>
-                        <td>Cell 2</td>
-                    </tr>
-                </tfoot>
-            </table>
-        </section>
-        <hr class="separator">
-        <section id="cards" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Cards</h2>
-            <div class="card big gap-regular">
-                <p>Create a "card container" with <code>card</code> class.</p>
-                <div class="card elevated">
-                    <p>You can also create an elevated card with <code>card elevated</code></p>
-                </div>
-                <p>You can alternatively create a "big card" with <code>card big</code> to compensate buttons and forms border-radiuses (like the one this text is in)</p>
-                <a class="btn">This button looks good within its card</a>
-            </div>
-        </section>
-        <hr class="separator">
-        <section id="grids" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Grids</h2>
-            <p>Create flexible layouts using a 12-column grid. Wrap columns in a <code>grid-row</code> and use <code>grid-col-[n]</code> classes (1 to 12) for widths. On mobile, columns stack vertically by default.</p>
-            <div class="grid-row gap-regular">
-                <div class="grid-col-12 card"><div><code>grid-col-12</code></div></div>
-                <div class="grid-col-6 card"><div><code>grid-col-6</code></div></div>
-                <div class="grid-col-6 card"><div><code>grid-col-6</code></div></div>
-                <div class="grid-col-4 card"><div><code>grid-col-4</code></div></div>
-                <div class="grid-col-4 card"><div><code>grid-col-4</code></div></div>
-                <div class="grid-col-4 card"><div><code>grid-col-4</code></div></div>
-                <div class="grid-col-3 card"><div><code>grid-col-3</code></div></div>
-                <div class="grid-col-3 card"><div><code>grid-col-3</code></div></div>
-                <div class="grid-col-3 card"><div><code>grid-col-3</code></div></div>
-                <div class="grid-col-3 card"><div><code>grid-col-3</code></div></div>
-                <div class="grid-col-2 card"><div><code>grid-col-2</code></div></div>
-                <div class="grid-col-2 card"><div><code>grid-col-2</code></div></div>
-                <div class="grid-col-2 card"><div><code>grid-col-2</code></div></div>
-                <div class="grid-col-2 card"><div><code>grid-col-2</code></div></div>
-                <div class="grid-col-2 card"><div><code>grid-col-2</code></div></div>
-                <div class="grid-col-2 card"><div><code>grid-col-2</code></div></div>
-            </div>
-        </section>
-        <hr class="separator">
-        <section id="modal" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Modals</h2>
-            <a id="modal-opener" class="btn">Open modal</a>
-        </section>
-        <hr class="separator">
-        <section id="utils" class="gap-regular">
-            <h2 class="ts-hero tw-bold">Utils</h2>
-            <div>
-                <h3 class="ts-display tw-bold">Inline code <code class="ts-body tw-regular">&lt;code&gt;Some inline code&lt;/code&gt;</code></h3>
-                <code>Some inline code</code>
-            </div>
-            <div>
-                <h3 class="ts-display tw-bold">Block of code <code class="ts-body tw-regular">&lt;pre&gt;&lt;code&gt;A block of code&lt;/code&gt;&lt;/pre&gt;</code></h3>
-                <pre><code>A block of code</code></pre>
-            </div>
-            <div>
-                <h3 class="ts-display tw-bold">Horizontal rule <code class="ts-body tw-regular">&lt;hr&gt;</code></h3>
-                <p>Horizontal rules are used to split blocks of elements. You can also give it a <code>.separator</code> class to make a physical line between them.</p>
-                <hr class="separator">
-            </div>
-        </section>
+      <section id="hero" class="gap-regular">
+        <h1 class="ts-huge tw-black">simpliestui</h1>
+        <h2 class="ts-hero tw-bold">A <span class="ts-hero tw-bold tc-primary">classic</span>, <span
+            class="ts-hero tw-bold tc-warning">simple</span> design system with classes</h2>
+        <a href="https://www.github.com/code-nuage/simpliestui" class="grid-col-6 btn">Project page</a>
+      </section>
+      <hr class="separator">
+      <section id="containers" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Containers</h2>
+        <p><code>container</code> is the main class of simpliestui. Insert it in a div to get an adaptative centered
+          surface.</p>
+        <pre><code>&lt;div class="container"&gt;
+            &lt;!-- content --&gt;
+            &lt;div&gt;</code></pre>
+      </section>
+      <hr class="separator">
+      <section id="text" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Text</h2>
+        <div class="grid-row gap-regular">
+          <div class="grid-col-6">
+            <h3 class="ts-display tw-bold"><code>text-font-* tf-*</code></h3>
+            <p class="tf-title">Some text <code class="tw-regular">tf-title</code></p>
+            <p class="tf-body">Some text <code class="tw-regular">tf-body</code></p>
+            <p class="tf-mono">Some text <code class="tw-regular">tf-mono</code></p>
+          </div>
+          <div class="grid-col-6">
+            <h3 class="ts-display tw-bold"><code>text-decoration-* td-*</code></h3>
+            <p class="td-none">Some text <code class="td-none">td-none</code></p>
+            <p class="td-under">Some text <code class="td-none">td-under</code></p>
+            <p class="td-dash">Some text <code class="td-none">td-dash</code></p>
+            <p class="td-wavy">Some text <code class="td-none">td-wavy</code></p>
+            <p class="td-dot">Some text <code class="td-none">td-dot</code></p>
+            <p class="td-over">Some text <code class="td-none">td-over</code></p>
+            <p class="td-double">Some text <code class="td-none">td-double</code></p>
+          </div>
+          <div class="grid-col-6">
+            <h3 class="ts-display tw-bold"><code>text-weight-* tw-*</code></h3>
+            <p class="tw-thin">Some text <code class="tw-regular">tw-thin</code></p>
+            <p class="tw-light">Some text <code class="tw-regular">tw-light</code></p>
+            <p class="tw-regular">Some text <code class="tw-regular">tw-regular</code></p>
+            <p class="tw-bold">Some text <code class="tw-regular">tw-bold</code></p>
+            <p class="tw-black">Some text <code class="tw-regular">tw-black</code></p>
+          </div>
+          <div class="grid-col-6">
+            <h3 class="ts-display tw-bold"><code>text-size-* ts-*</code></h3>
+            <p class="ts-caption">Some text <code class="ts-body">ts-caption</code></p>
+            <p class="ts-body">Some text <code class="ts-body">ts-body</code></p>
+            <p class="ts-medium">Some text <code class="ts-body">ts-medium</code></p>
+            <p class="ts-display">Some text <code class="ts-body">ts-display</code></p>
+            <p class="ts-hero">Some text <code class="ts-body">ts-hero</code></p>
+            <p class="ts-huge">Some text <code class="ts-body">ts-huge</code></p>
+          </div>
+          <div class="grid-col-6">
+            <h3 class="ts-display tw-bold"><code>text-color-* tc-*</code></h3>
+            <p class="tc-default">Some text <code class="tc-default">tc-default</code></p>
+            <p class="tc-dark">Some text <code class="tc-default">tc-dark</code></p>
+            <p class="tc-light">Some text <code class="tc-default">tc-light</code></p>
+            <p class="tc-primary">Some text <code class="tc-default">tc-primary</code></p>
+            <p class="tc-secondary">Some text <code class="tc-default">tc-secondary</code></p>
+            <p class="tc-tertiary">Some text <code class="tc-default">tc-tertiary</code></p>
+            <p class="tc-positive">Some text <code class="tc-default">tc-positive</code></p>
+            <p class="tc-warning">Some text <code class="tc-default">tc-warning</code></p>
+            <p class="tc-negative">Some text <code class="tc-default">tc-negative</code></p>
+          </div>
+        </div>
+      </section>
+      <hr class="separator">
+      <section id="buttons" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Buttons</h2>
+        <div>
+          <a class="btn">Link</a>
+          <a class="btn secondary">Cancel</a>
+          <a class="btn tertiary">Disabled</a>
+          <a class="btn positive">Create</a>
+          <a class="btn warning">Update</a>
+          <a class="btn negative">Delete</a>
+          <hr>
+          <a class="btn secondary left">Left</a><a class="btn center">Center</a><a class="btn negative right">Right</a>
+        </div>
+      </section>
+      <hr class="separator">
+      <section id="tags" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Tags</h2>
+        <div>
+          <a class="tag">Tag</a>
+          <a class="tag secondary">Canceled</a>
+          <a class="tag tertiary">Disabled</a>
+          <a class="tag positive">Created</a>
+          <a class="tag warning">Updated</a>
+          <a class="tag negative">Deleted</a>
+        </div>
+      </section>
+      <hr class="separator">
+      <section id="forms" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Forms</h2>
+        <form class="grid-row gap-regular">
+          <input class="grid-col-6" type="text" name="firstName" placeholder="Firstname">
+          <input class="grid-col-6" type="text" name="lastName" placeholder="Lastname">
+          <input class="grid-col-12" type="email" name="email" placeholder="Email">
+          <input class="grid-col-12" type="text" name="pseudo" placeholder="Pseudonym">
+          <input class="grid-col-12" type="password" name="password" placeholder="Password">
+          <input class="grid-col-12" type="password" name="repeatPassword" placeholder="Repeat password">
+          <label class="check-form grid-col-6" for="check-cgu">
+            <input id="check-cgu" type="checkbox" name="gcu">
+            <span>Accept GCU*</span>
+          </label>
+          <label class="check-form grid-col-6" for="check-emails">
+            <input id="check-emails" type="checkbox" name="check-email">
+            <span>I accept to receive mails about our product</span>
+          </label>
+          <input type="button" value="Register" class="btn grid-col-12">
+        </form>
+      </section>
+      <hr class="separator">
+      <section id="forms" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Tables</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Table header</th>
+              <th>Cell header 1</th>
+              <th>Cell header 2</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cell 1</td>
+              <td>Cell 2</td>
+              <td>Cell 3</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th>Table footer</td>
+              <td>Cell header 1</td>
+              <td>Cell 2</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+      <hr class="separator">
+      <section id="cards" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Cards</h2>
+        <div class="card big gap-regular">
+          <p>Create a "card container" with <code>card</code> class.</p>
+          <div class="card elevated">
+            <p>You can also create an elevated card with <code>card elevated</code></p>
+          </div>
+          <p>You can alternatively create a "big card" with <code>card big</code> to compensate buttons and forms
+            border-radiuses (like the one this text is in)</p>
+          <a class="btn">This button looks good within its card</a>
+        </div>
+      </section>
+      <hr class="separator">
+      <section id="grids" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Grids</h2>
+        <p>Create flexible layouts using a 12-column grid. Wrap columns in a <code>grid-row</code> and use
+          <code>grid-col-[n]</code> classes (1 to 12) for widths. On mobile, columns stack vertically by default.
+        </p>
+        <div class="grid-row gap-regular">
+          <div class="grid-col-12 card">
+            <div><code>grid-col-12</code></div>
+          </div>
+          <div class="grid-col-6 card">
+            <div><code>grid-col-6</code></div>
+          </div>
+          <div class="grid-col-6 card">
+            <div><code>grid-col-6</code></div>
+          </div>
+          <div class="grid-col-4 card">
+            <div><code>grid-col-4</code></div>
+          </div>
+          <div class="grid-col-4 card">
+            <div><code>grid-col-4</code></div>
+          </div>
+          <div class="grid-col-4 card">
+            <div><code>grid-col-4</code></div>
+          </div>
+          <div class="grid-col-3 card">
+            <div><code>grid-col-3</code></div>
+          </div>
+          <div class="grid-col-3 card">
+            <div><code>grid-col-3</code></div>
+          </div>
+          <div class="grid-col-3 card">
+            <div><code>grid-col-3</code></div>
+          </div>
+          <div class="grid-col-3 card">
+            <div><code>grid-col-3</code></div>
+          </div>
+          <div class="grid-col-2 card">
+            <div><code>grid-col-2</code></div>
+          </div>
+          <div class="grid-col-2 card">
+            <div><code>grid-col-2</code></div>
+          </div>
+          <div class="grid-col-2 card">
+            <div><code>grid-col-2</code></div>
+          </div>
+          <div class="grid-col-2 card">
+            <div><code>grid-col-2</code></div>
+          </div>
+          <div class="grid-col-2 card">
+            <div><code>grid-col-2</code></div>
+          </div>
+          <div class="grid-col-2 card">
+            <div><code>grid-col-2</code></div>
+          </div>
+        </div>
+      </section>
+      <hr class="separator">
+      <section id="modal" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Modals</h2>
+        <a id="modal-opener" class="btn">Open modal</a>
+      </section>
+      <hr class="separator">
+      <section id="utils" class="gap-regular">
+        <h2 class="ts-hero tw-bold">Utils</h2>
+        <div>
+          <h3 class="ts-display tw-bold">Inline code <code class="ts-body tw-regular">&lt;code&gt;Some inline
+              code&lt;/code&gt;</code></h3>
+          <code>Some inline code</code>
+        </div>
+        <div>
+          <h3 class="ts-display tw-bold">Block of code <code class="ts-body tw-regular">&lt;pre&gt;&lt;code&gt;A block
+              of code&lt;/code&gt;&lt;/pre&gt;</code></h3>
+          <pre><code>A block of code</code></pre>
+        </div>
+        <div>
+          <h3 class="ts-display tw-bold">Horizontal rule <code class="ts-body tw-regular">&lt;hr&gt;</code></h3>
+          <p>Horizontal rules are used to split blocks of elements. You can also give it a <code>.separator</code> class
+            to make a physical line between them.</p>
+          <hr class="separator">
+        </div>
+      </section>
     </div>
-    </main>
-    <footer>
+  </main>
+  <footer>
     <div class="container gap-regular">
-        <span class="tc-light">code-nuage 2025-2026</span>
+      <span class="tc-light">code-nuage 2025-2026</span>
     </div>
-    </footer>
-    <script src="script.js"></script>
+  </footer>
+  <script src="script.js"></script>
 </body>
+
 </html>

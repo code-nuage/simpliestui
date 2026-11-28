@@ -8,6 +8,7 @@
 - Gaps
 - Texts
 - Buttons
+- Tags
 - Forms
 - Tables
 - Cards
@@ -198,6 +199,25 @@ span, h1, h2, h3, h4, h5, h6, p, a, input, select, label, th, td, button {
 .button.positive,  .btn.positive  { background-color: var(--ca-positive); }
 .button.warning,   .btn.warning   { background-color: var(--ca-warning); }
 .button.negative,  .btn.negative  { background-color: var(--ca-negative); }
+
+/* --+ Tags +-- */
+.button, .btn {
+    display: inline-block;                                                     /* Fixes tag overlap*/
+    padding: var(--sp-tiny) var(--sp-small);
+    border-radius: var(--br-in);
+    border: none;
+    color: var(--cn-light);
+    text-align: center;
+
+    background-color: var(--ca-primary);                                       /* Stylise the "default" tag with primary tag style */
+}
+
+.tag.primary   { background-color: var(--ca-primary); }
+.tag.secondary { background-color: var(--ca-secondary); }
+.tag.tertiary  { background-color: var(--ca-tertiary); }
+.tag.positive  { background-color: var(--ca-positive); }
+.tag.warning   { background-color: var(--ca-warning); }
+.tag.negative  { background-color: var(--ca-negative); }
 
 /* --+ Forms +-- */
 input[type="text"],
