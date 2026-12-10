@@ -201,7 +201,7 @@ span, h1, h2, h3, h4, h5, h6, p, a, input, select, label, th, td, button {
 .button.negative,  .btn.negative  { background-color: var(--ca-negative); }
 
 /* --+ Tags +-- */
-.button, .btn {
+.tag {
     display: inline-block;                                                     /* Fixes tag overlap*/
     padding: var(--sp-tiny) var(--sp-small);
     border-radius: var(--br-in);
